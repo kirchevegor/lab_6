@@ -2,7 +2,9 @@
 #include <memory>
 #include <string>
 #include "DocumentController.h"
+#ifdef _WIN32
 #include <windows.h>
+#endif
 
 void printMenu() {
     std::cout << "\nВыберите действие:\n";
@@ -31,7 +33,7 @@ int main() {
             case 1: { // Создать новый документ
                 controller.createDocument();
                 break;
-            }
+            }7
 
             case 2: { // Импортировать документ из файла
                 std::string filename;
