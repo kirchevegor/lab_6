@@ -33,7 +33,7 @@ int main() {
             case 1: { // Создать новый документ
                 controller.createDocument();
                 break;
-            }7
+            }
 
             case 2: { // Импортировать документ из файла
                 std::string filename;
